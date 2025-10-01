@@ -1,0 +1,6 @@
+.venv/
+
+samples/
+
+.DS_Store
+Thumbs.db
